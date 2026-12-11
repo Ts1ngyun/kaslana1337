@@ -287,8 +287,8 @@ html.intro-boot .site-header,html.intro-boot main,html.intro-boot .site-footer{v
 body.just-arrived .hero-copy{animation:hero-in 1.5s ease both}
 body.just-arrived .finality-character{animation:character-in 1.6s ease both}
 body.just-arrived .site-header{animation:hero-in 1.5s .3s both}
-html.reveal-enabled .reveal{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.3,1)}
-html.reveal-enabled .reveal.is-visible{opacity:1;transform:translateY(0)}
+.reveal.is-visible{animation:chapter-in 1s cubic-bezier(.2,.7,.3,1) both}
+@keyframes chapter-in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @keyframes logo-draw{to{stroke-dashoffset:0}}
 @keyframes logo-appear{from{opacity:0;transform:translateY(7px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 @keyframes window-pass{0%{transform:translateX(0) skewX(-8deg);opacity:0}10%{opacity:1}100%{transform:translateX(2400%) skewX(-8deg);opacity:0}}
@@ -362,4 +362,79 @@ body.motion-off .reveal{opacity:1!important;transform:none!important}
  .hero{height:870px}
  .hero-art{top:84px;height:555px}
  .hero-copy{padding-top:475px}
+}
+
+/* The letter preview shares the closing section's violet rule and typography. */
+.guestbook-preview {
+  width: min(100%, 34rem);
+  margin: 12px auto 0;
+  color: #cbb4df;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.guestbook-preview summary {
+  width: fit-content;
+  margin-inline: auto;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+.guestbook-preview[open] {
+  padding-bottom: 12px;
+  border-block-end: 1px solid var(--line);
+}
+.guestbook-preview p { margin: 8px 0; }
+.guestbook-preview ul { padding: 0; margin: 0; list-style: none; }
+.guestbook-preview li a {
+  display: block;
+  padding: 10px;
+  text-align: start;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.guestbook-preview button {
+  min-height: 40px;
+  padding-inline: 14px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.guestbook-preview a:hover, .guestbook-preview summary:hover { color: white; }
+.intro.film-still *, .intro.film-still *::before, .intro.film-still *::after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (max-width: 780px) {
+  .intro.film-still .train-image { background-image: url("../images/finality/train-780.webp"); }
+}
+html.instant-scroll { scroll-behavior: auto; }
+.button.primary:focus-visible { outline-offset: -5px; outline-color: #382754; }
+#music-open { display: inline-flex; align-items: center; min-height: 40px; font-size: 11px; }
+.music-progress, .music-volume > input {
+  height: 36px;
+  background-repeat: no-repeat;
+  background-size: 100% 3px;
+  background-position: center;
+}
+.music-progress { margin-block: 0 -10px; }
+.music-volume > input { background-size: 100% 2px; }
+.site-footer > p, .footer-links, .footer-links button {
+  font-size: 11px;
+  color: #b2a5c1;
+}
+.footer-links a, .footer-links button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.footer-links button:disabled { opacity: 1; }
+.music-footnote, .music-playlist button > span, .chapter-nav span, .footer-brand small { color: #a296b1; }
+
+@media (max-width: 760px) {
+  /* Use the existing space above and below each chapter name for touch. */
+  .chapter-nav a { padding-block: 16px; margin-block: -16px; }
+  .chapter-nav a + a {
+    border-left-color: transparent;
+    background: linear-gradient(var(--line), var(--line)) left center / 1px 1.4em no-repeat;
+  }
 }

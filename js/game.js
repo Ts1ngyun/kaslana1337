@@ -84,7 +84,6 @@
     overlay.hidden = state === 'running';
     pauseButton.disabled = state !== 'running' && state !== 'paused';
     pauseButton.innerHTML = state === 'paused' ? '<span aria-hidden="true">▷</span> 继续' : '<span aria-hidden="true">Ⅱ</span> 暂停';
-    pauseButton.setAttribute('aria-label', state === 'paused' ? '继续游戏' : '暂停游戏');
     jumpButton.disabled = state === 'paused' || state === 'over';
     if (state === 'paused') {
       eyebrow.textContent = 'TAKE A LITTLE BREAK';

@@ -8,12 +8,12 @@ A non-commercial fan website dedicated to **Kiana Kaslana** from *Honkai Impact 
 
 ## Features
 
-- **Train opening**: the site's emblem appears, followed by a carriage and light transition into the page. Play it from the masthead, skip it with Escape, or view its still scene with reduced motion.
+- **Train opening**: the site's emblem appears, followed by a carriage and light transition into the page. The first visit to the homepage in a tab plays the opening. Skip it with the on-screen button or Escape, or replay it from the header. Chapter links and reduced motion open directly on the page. Low-power devices and manual replay with motion off use a still carriage.
 - **Finality artwork**: character art, stars, orbital details, subtle mouse parallax, and scroll reveals, with layouts for phones, tablets, and PCs.
 - **Graduation Trip memories**: retains the original Kiana image, quotations, and fan copy, with a link to the official PV.
-- **Music from Kiana**: a midnight-blue player for Da Capo, 飞鸟说, Moon Halo, and Starfall. Supports play/pause, track switching, seeking, and volume, preserving volume across tracks. NetEase audio is requested only after Play; no music files are stored in the repository. Each song links to its original page.
+- **Music from Kiana**: a purple player for Da Capo, 飞鸟说, Moon Halo, and Starfall. Supports play/pause, track switching, seeking, and volume, preserving volume across tracks. NetEase audio is requested only after Play; no music files are stored in the repository. Each song links to its original page.
 - **FlyMe2theMoon**: a local chibi Kiana runner. Jump over moon crystals and collect stars for 25 points each. Each run randomly chooses one of three expressions, preserved through pause/resume.
-- **Guestbook**: open the original GitHub Issues board or expand recent letters on demand.
+- **Guestbook**: expand the preview at the end of the journey to read up to six recent GitHub Issues, or follow the original link to leave a message.
 - **Local records**: the personal best stays in the current browser, with no accounts or online leaderboard. Keyboard and touch controls are supported. The game pauses when switching tabs, leaving the game area, or resizing the screen.
 - **Greetings and wishes**: welcomes the captain according to the visitor's local clock and includes a daily encouragement button. This copy is fan-written, not official character dialogue.
 - **Motion and accessibility**: respects reduced-motion preferences, provides a footer motion switch, keyboard focus indicators and status announcements, and a **Rolling back the year** link to return to the top.
@@ -55,11 +55,10 @@ Built with HTML5, CSS3, vanilla JavaScript, and Canvas 2D, without runtime depen
 
 ```text
 index.html                  Current page
-css/memorial.css            Editorial cover, typography and responsive components
-css/film-game.css           Train film, runner and blessing notification
-js/guestbook.js             Read-only preview of GitHub Issues
+css/finality.css            Finality theme, opening, and responsive styles
 js/experience.js            Opening, parallax, reveals, and motion switch
 js/site.js                  Local-time greetings and wishes
+js/guestbook.js             On-demand GitHub Issues preview
 js/music.js                 Online music player
 js/game-core.js              Runner physics, collisions, and scoring
 js/game.js                   Scene, controls, and local records
@@ -67,13 +66,13 @@ js/character.js              Chibi expressions and animation
 images/finality/             Finality art, PV cover, and train environment
 images/                     Original images, runner atlas, and favicon
 scripts/serve.cjs            Optional local preview server
-tests/                      Game tests
+tests/                      Game and opening regression tests
 v2_final/                   Complete V2 archive
 v1/                         Original V1 archive
 DESIGN-SOURCES.md            Asset sources and generation notes
 ```
 
-Run game tests with Node.js 18 or later:
+Run the tests with Node.js 18 or later:
 
 ```sh
 npm test

@@ -1,6 +1,6 @@
-# Design sources
+# Finality design sources
 
-The preceding Finality edition introduced the following artwork. The lunar memorial edition reuses these repository assets and retains the existing GitHub Pages configuration.
+The website uses the original Finality artwork, layout and train opening.
 
 - Opening reference: [Honkai Impact 3rd — Graduation Trip, official PV](https://www.bilibili.com/video/BV1Kj411g7Lu/). The opening uses a custom fan-site emblem and a new train environment, not the production studios' logos.
 - `images/finality/graduation.webp`: official PV cover, retrieved from the public Bilibili video metadata. Source: https://i1.hdslb.com/bfs/archive/05133458ba400998f8b87532c46f781059c5c8d7.jpg
@@ -15,12 +15,8 @@ The preceding Finality edition introduced the following artwork. The lunar memor
 
 ## Local preview
 
-Open `index.html` directly, or run `npm run dev` and visit the printed local URL. The current edition starts at the cover. Use the header’s film button to play the opening. Reduced motion presents a still carriage. The footer motion switch controls decorative effects.
+Open `index.html` directly, or run `npm run dev` and visit the printed local URL. The opening runs on the first visit in a browser tab; use the header's replay button to see it again. Reduced motion skips the opening by default. The footer motion switch controls decorative effects.
 
-The memorial edition loads `css/memorial.css`, `css/film-game.css` and `js/experience.js`. Earlier stylesheet URLs are retained for compatibility.
-
-## Lunar memorial edition
-
-The original `lunar-study.webp` is a procedural illustration: layered noise, irregular rims and directional shading on a projected sphere. It is decorative art, not astronomical data. The 640-pixel character and 780-pixel train files are resized copies of the repository assets listed above. Reference-site screenshots in `docs/design-research/arknights/` document design observations only. The site renders none of these reference images.
+The 640-pixel character and 780-pixel train images are resized copies of the corresponding assets above. `css/finality.css` and `js/experience.js` control their presentation. The reference screenshots in [design research](docs/design-research/arknights/README.md) document observations from the Arknights website. The runtime uses the Kiana artwork listed here.
 
 README.zh-CN.md and README.md provide Chinese and English documentation, including the GPT6.1Astra creative assistance credit.
