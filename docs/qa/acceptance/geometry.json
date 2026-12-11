@@ -1,0 +1,557 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          1440,
+          107
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          86.4,
+          334,
+          340.3,
+          168.1
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "46.08px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          86.4,
+          0,
+          1267.2,
+          718.4
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          532.8,
+          80.9,
+          1065.6,
+          818.1
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          86.4,
+          1211.4,
+          395.4,
+          71.3
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "47.52px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          605.3,
+          2204.7,
+          1,
+          1
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "24px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          86.4,
+          2931.8,
+          1267.2,
+          520
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          1440,
+          107
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          86.4,
+          334,
+          340.3,
+          168.1
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "46.08px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          86.4,
+          0,
+          1267.2,
+          718.4
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          532.8,
+          80.9,
+          1065.6,
+          818.1
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          86.4,
+          1211.4,
+          395.4,
+          71.3
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "47.52px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          86.4,
+          2242,
+          444.8,
+          128.7
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "39px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          86.4,
+          2942.8,
+          1267.2,
+          520
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#hero-art": false,
+      "#journey-title": false,
+      "#music-heading": true,
+      "#game-panel": true
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          768,
+          107
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          46.1,
+          338.1,
+          288,
+          142.3
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "39px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          46.1,
+          0,
+          675.8,
+          692.5
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          268.8,
+          133,
+          629.8,
+          890
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          46.1,
+          1345.4,
+          233,
+          42
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "28px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          322.5,
+          2250.4,
+          1,
+          1
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "24px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          46.1,
+          2943.9,
+          675.8,
+          520
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          768,
+          107
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          46.1,
+          338.1,
+          288,
+          142.3
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "39px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          46.1,
+          0,
+          675.8,
+          692.5
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          268.8,
+          133,
+          629.8,
+          890
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          46.1,
+          1345.4,
+          233,
+          42
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "28px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          46.1,
+          2287.8,
+          241.4,
+          108.9
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "33px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          46.1,
+          2978.9,
+          675.8,
+          520
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#hero-art": false,
+      "#journey-title": false,
+      "#music-heading": true,
+      "#game-panel": true
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "baseline": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          390,
+          93
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          27,
+          551.6,
+          236.3,
+          116.5
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "32px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          27,
+          0,
+          336,
+          848.2
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          0,
+          78,
+          468,
+          610
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          27,
+          1104.6,
+          274.6,
+          49.5
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "33px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          26,
+          2273.2,
+          1,
+          1
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "24px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          27,
+          2913.8,
+          336,
+          438
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "revised": {
+      ".site-header": {
+        "rect": [
+          0,
+          0,
+          390,
+          93
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-title": {
+        "rect": [
+          27,
+          551.6,
+          236.3,
+          116.5
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "32px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      ".hero-copy": {
+        "rect": [
+          27,
+          0,
+          336,
+          848.2
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#hero-art": {
+        "rect": [
+          0,
+          78,
+          468,
+          610
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#journey-title": {
+        "rect": [
+          27,
+          1104.6,
+          274.6,
+          49.5
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "33px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#music-heading": {
+        "rect": [
+          27,
+          2139.2,
+          336,
+          48
+        ],
+        "font": "\"Times New Roman\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+        "fontSize": "32px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "#game-panel": {
+        "rect": [
+          27,
+          2943.7,
+          336,
+          438
+        ],
+        "font": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "fontSize": "16px",
+        "color": "rgb(238, 238, 250)",
+        "background": "rgb(23, 19, 44)"
+      }
+    },
+    "difference": {
+      ".site-header": false,
+      "#hero-title": false,
+      ".hero-copy": false,
+      "#hero-art": false,
+      "#journey-title": false,
+      "#music-heading": true,
+      "#game-panel": true
+    }
+  }
+]

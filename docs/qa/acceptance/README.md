@@ -2,7 +2,7 @@
 
 ## 修改前后
 
-左为主分支，右为重构版。以下均为相同视口、同一浏览器的实拍首屏。
+左为主分支，右为保留主体风格的修订版。以下均为相同视口、同一浏览器的实拍首屏。
 
 ![桌面首屏对比](compare-1440x900.webp)
 
@@ -22,11 +22,7 @@ Lighthouse 13.8.0 通过本机 HTTP 在新的 Chrome 进程中以默认 mobile �
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | baseline | mobile | 81 | 100 | 100 | 100 | 4.3 s | 240 ms | 0 |
 | baseline | desktop | 99 | 100 | 100 | 100 | 0.8 s | 0 ms | 0 |
-| final | mobile | 94 | 100 | 100 | 100 | 3.0 s | 50 ms | 0 |
-| final | desktop | 100 | 100 | 100 | 100 | 0.6 s | 0 ms | 0 |
+| style | mobile | 100 | 100 | 100 | 100 | 1.1 s | 50 ms | 0 |
+| style | desktop | 100 | 100 | 100 | 100 | 0.3 s | 0 ms | 0 |
 
-原始 Lighthouse JSON 已用 gzip 存档：[原版手机](baseline-mobile.lhr.json.gz)、[原版桌面](baseline-desktop.lhr.json.gz)、[新版手机](final-mobile.lhr.json.gz)、[新版桌面](final-desktop.lhr.json.gz)。解压后可用 Lighthouse Viewer 导入查看。
-
-## 部署物核对
-
-最终测试从 `37cfa660cf` 的 Git 树导出全新的静态目录，通过本机 HTTP 提供入口及依赖。Nu HTML Checker 对入口报告 0 个错误，原站 SEO 元数据字段均保留。
+原始 Lighthouse JSON 已用 gzip 存档：[原版手机](baseline-mobile.lhr.json.gz)、[原版桌面](baseline-desktop.lhr.json.gz)、[新版手机](style-mobile.lhr.json.gz)、[新版桌面](style-desktop.lhr.json.gz)。解压后可用 Lighthouse Viewer 导入查看。
