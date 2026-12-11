@@ -1,159 +1,511 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2f1ed">
-  <meta name="description" content="然后，向着明天。献给琪亚娜·卡斯兰娜的小小宇宙，一场从毕业旅行驶向月面的旅程。">
-  <title>Kiana's little universe</title>
-  <script>
-    if (location.protocol !== 'http:') {
-      const policy = document.createElement('meta');
-      policy.httpEquiv = 'Content-Security-Policy';
-      policy.content = 'upgrade-insecure-requests';
-      document.head.appendChild(policy);
-    }
-  </script>
-  <link rel="icon" href="images/moon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/film-game.css">
-  <link rel="stylesheet" href="css/memorial.css">
-  <link rel="preload" as="image" href="images/finality/kiana.webp">
-  <script src="js/game-core.js" defer></script>
-  <script src="js/character.js" defer></script>
-  <script src="js/game.js" defer></script>
-  <script src="js/site.js" defer></script>
-  <script src="js/music.js" defer></script>
-  <script src="js/guestbook.js" defer></script>
-  <script src="js/experience.js" defer></script>
-</head>
-<body id="top">
-  <a class="skip-link" href="#main">跳到主要内容</a>
-  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="月面列车开场动画" data-phase="logo">
-    <div class="intro-grain" aria-hidden="true"></div>
-    <button class="intro-skip" id="skip-intro" type="button">跳过开场 <span>↗</span></button>
-    <div class="intro-logo" aria-hidden="true">
-      <div class="intro-emblem"><svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 8 59 39 90 50 59 61 50 92 41 61 10 50 41 39Z"/><path d="M50 24 54 44 75 50 54 56 50 76 46 56 25 50 46 44Z"/><circle cx="50" cy="50" r="36"/><path d="M20 20 35 35M65 65l15 15M80 20 65 35M35 65 20 80"/></svg></div>
-      <span class="intro-wordmark">K I A N A</span>
-      <span class="intro-subtitle">a little universe, an endless journey.</span>
-    </div>
-    <div class="train-scene" aria-hidden="true">
-      <div class="train-image"></div>
-      <div class="train-vignette"></div>
-      <div class="train-reflection"></div>
-      <div class="window-streaks"><i></i><i></i><i></i></div>
-      <div class="train-caption"><small>THE NEXT STOP</small><strong>然后，向着明天</strong><span>Next station · the Moon</span></div>
-      <div class="train-door door-left"></div><div class="train-door door-right"></div>
-    </div>
-    <div class="arrival-light" aria-hidden="true"></div>
-    <div class="intro-route" aria-hidden="true"><span>EARTH</span><i><b></b></i><span>MOON</span></div>
-  </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2f1ed" />
+    <meta
+      name="description"
+      content="然后，向着明天。献给琪亚娜·卡斯兰娜的小小宇宙，一场从毕业旅行驶向月面的旅程。"
+    />
+    <title>Kiana's little universe</title>
+    <script>
+      if (location.protocol !== "http:") {
+        const policy = document.createElement("meta");
+        policy.httpEquiv = "Content-Security-Policy";
+        policy.content = "upgrade-insecure-requests";
+        document.head.appendChild(policy);
+      }
+    </script>
+    <link rel="icon" href="images/moon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/film-game.css" />
+    <link rel="stylesheet" href="css/memorial.css" />
 
-  <header class="site-header" id="site-header">
-    <a class="brand" href="#top"><img src="images/moon.svg" alt="" width="32" height="32"><span>月面漫游<small>Kiana’s little universe</small></span></a>
-    <nav class="chapter-links" aria-label="主导航"><a href="#journey">回忆</a><a href="#kiana-music">音乐</a><a href="#moon-run">月面跑酷</a><a href="#guestbook">留言板</a></nav>
-    <button class="film-button" type="button" id="replay-intro"><span aria-hidden="true">▷</span> 列车开场</button>
-    <details class="mobile-menu"><summary>目录</summary><nav aria-label="章节目录"><a href="#journey">毕业旅行</a><a href="#kiana-music">原声选集</a><a href="#moon-run">月面跑酷</a><a href="#guestbook">月面来信</a></nav></details>
-  </header>
-  <main id="main">
-    <section class="hero" id="welcome" aria-labelledby="hero-title">
-      <div class="hero-picture" aria-hidden="true"><div class="sky-orbit"></div><div class="lunar-disc"></div><span class="sky-star">✧</span></div>
-      <div class="hero-art" id="hero-art"><img src="images/finality/kiana.webp" alt="终焉之律者琪亚娜，长发与羽翼随身展开" width="1198" height="1151" fetchpriority="high"></div>
-      <div class="hero-copy">
-        <p class="kicker hero-kicker"><span class="line"></span> Honkai Impact 3rd <span>/</span> Character memorial</p>
-        <h1 id="hero-title" lang="en">Kiana<br> <em>Kaslana.</em></h1>
-        <p class="chinese-name">琪亚娜<span>·</span>卡斯兰娜</p>
-        <p class="heroline">为世界上所有的美好而战。</p>
-        <a href="#journey" class="ink-link">翻开回忆 <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="art-caption"><i></i><span>终焉之律者<small lang="en">Herrscher of Finality</small></span></div>
-      <div class="hero-folio"><span>月面漫游</span><i></i><span lang="en">Earth to Moon</span></div>
-    </section>
-    <section class="memory chapter" id="journey" aria-labelledby="journey-title">
-      <header class="chapter-head"><span class="kicker">01 <i></i> Memories</span><h2 id="journey-title">毕业旅行<span lang="en">Graduation Trip</span></h2></header>
-      <div class="memory-spread">
-        <figure><a class="pv" href="https://www.bilibili.com/video/BV1Kj411g7Lu/" target="_blank" rel="noopener noreferrer" aria-label="在哔哩哔哩观看官方《毕业旅行》PV（新窗口）"><img src="images/finality/graduation.webp" width="960" height="600" alt="琪亚娜在列车上回望" loading="lazy"><span class="watch"><b aria-hidden="true">▷</b> 观看官方短片 ↗</span></a><figcaption>《崩坏3》官方动画短片 <span>毕业旅行</span></figcaption></figure>
-        <div class="memory-essay"><p class="kicker">月面寄语</p><h3>然后，<br>向着明天。</h3><p>这里是属于琪亚娜·卡斯兰娜的小小角落。把那些闪闪发光的瞬间，留在这片为她而亮的星空里。</p><blockquote lang="en">May you, the beauty of this world, <em>always shine.</em></blockquote></div>
-      </div>
-    </section>
-    <section class="sound chapter" id="kiana-music" aria-labelledby="music-heading">
-      <div class="sound-layout"><div class="sound-title"><span class="kicker">02 <i></i> Soundtrack</span><h2 id="music-heading">原声选集<span lang="en">Soundtrack</span></h2><figure class="sleeve"><img src="images/finality/train.webp" width="1672" height="941" alt="驶向月面的列车车厢" loading="lazy"><figcaption>琪宝请你听听歌。</figcaption></figure></div>
-      <div class="audio-desk">      <div class="music-player">
-        <div class="music-track-info">
-          <div>
-            <h3 id="music-title">「Da Capo」</h3>
-            <p id="music-artist">HOYO-MiX</p>
-          </div>
-          <a id="music-open" href="https://music.163.com/song?id=2026565329" target="_blank" rel="noopener noreferrer">在网易云打开<span class="sr-only">，在新标签页打开</span></a>
+    <script src="js/game-core.js" defer></script>
+    <script src="js/character.js" defer></script>
+    <script src="js/game.js" defer></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/music.js" defer></script>
+    <script src="js/guestbook.js" defer></script>
+    <script src="js/experience.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <div
+      class="intro"
+      id="intro"
+      role="dialog"
+      aria-modal="true"
+      aria-label="月面列车开场动画"
+      data-phase="logo"
+    >
+      <div class="intro-grain" aria-hidden="true"></div>
+      <button class="intro-skip" id="skip-intro" type="button">
+        跳过开场 <span>↗</span>
+      </button>
+      <div class="intro-logo" aria-hidden="true">
+        <div class="intro-emblem">
+          <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <path d="M50 8 59 39 90 50 59 61 50 92 41 61 10 50 41 39Z" />
+            <path d="M50 24 54 44 75 50 54 56 50 76 46 56 25 50 46 44Z" />
+            <circle cx="50" cy="50" r="36" />
+            <path d="M20 20 35 35M65 65l15 15M80 20 65 35M35 65 20 80" />
+          </svg>
         </div>
-        <div class="music-bottom-row">
-          <div class="music-controls" role="group" aria-label="音乐播放控制">
-            <button id="music-previous" class="music-skip" type="button" aria-label="上一首"><svg width="15" height="15" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 4h2v12H4zm12 0v12L7 10z"/></svg></button>
-            <button id="music-play" class="music-play" type="button" aria-label="播放 Da Capo" aria-pressed="false"><span id="music-play-icon" aria-hidden="true">▷</span></button>
-            <button id="music-next" class="music-skip" type="button" aria-label="下一首"><svg width="15" height="15" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M14 4h2v12h-2zM4 4l9 6-9 6z"/></svg></button>
-          </div>
-          <p id="music-message" role="status" aria-live="polite">未播放</p>
-          <label class="music-volume" id="music-volume-group" for="music-volume">
-            <span>音量</span>
-            <input id="music-volume" type="range" min="0" max="100" step="1" value="70" aria-label="音乐音量" aria-valuetext="70%">
-            <output id="music-volume-value" for="music-volume">70%</output>
-          </label>
-          <span class="music-time"><span id="music-elapsed">0:00</span><span aria-hidden="true"> / </span><span id="music-duration">2:14</span></span>
-        </div>
-        <input id="music-progress" class="music-progress" type="range" min="0" max="134.594" step="0.1" value="0" aria-label="歌曲播放进度" aria-valuetext="0 分 0 秒，共 2 分 14 秒" disabled>
-        <audio id="music-audio" preload="none"></audio>
+        <span class="intro-wordmark">K I A N A</span>
+        <span class="intro-subtitle"
+          >a little universe, an endless journey.</span
+        >
       </div>
-      <div class="music-playlist" role="group" aria-label="选择歌曲">
-        <button type="button" data-track="0" aria-pressed="true"><span>01</span> Da Capo</button>
-        <button type="button" data-track="1" aria-pressed="false"><span>02</span> 飞鸟说</button>
-        <button type="button" data-track="2" aria-pressed="false"><span>03</span> Moon Halo</button>
-        <button type="button" data-track="3" aria-pressed="false"><span>04</span> Starfall</button>
+      <div class="train-scene" aria-hidden="true">
+        <div class="train-image"></div>
+        <div class="train-vignette"></div>
+        <div class="train-reflection"></div>
+        <div class="window-streaks"><i></i><i></i><i></i></div>
+        <div class="train-caption">
+          <small>THE NEXT STOP</small><strong>然后，向着明天</strong
+          ><span>Next station · the Moon</span>
+        </div>
+        <div class="train-door door-left"></div>
+        <div class="train-door door-right"></div>
       </div>
-      <noscript><p class="music-noscript">开启 JavaScript 后可在这里播放，也可以点击“在网易云打开”听歌。</p></noscript>
-</div></div></section>
-    <section class="arcade chapter" id="moon-run" aria-labelledby="game-title">
-      <header class="chapter-head"><span class="kicker">03 <i></i> Lunar Arcade</span><h2 id="game-title">月面跑酷<span lang="en">FlyMe2theMoon</span></h2></header>
-      <p class="arcade-copy">和究极无敌巨TM可爱的琪亚娜一起去月球吧</p>      <div class="game-panel" id="game-panel">
-        <div class="game-topbar">
-          <span class="game-label"><span aria-hidden="true">☾</span> FlyMe2theMoon</span>
-          <div class="scoreboard" aria-label="游戏分数">
-            <span><small>本次得分</small><strong id="score">00000</strong></span>
-            <span><small id="best-label">本机最高</small><strong id="best-score">00000</strong></span>
+      <div class="arrival-light" aria-hidden="true"></div>
+      <div class="intro-route" aria-hidden="true">
+        <span>EARTH</span><i><b></b></i><span>MOON</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#top"
+        ><img src="images/moon.svg" alt="" width="32" height="32" /><span
+          >月面漫游<small>Kiana’s little universe</small></span
+        ></a
+      >
+      <nav class="chapter-links" aria-label="主导航">
+        <a href="#journey">回忆</a><a href="#kiana-music">音乐</a
+        ><a href="#moon-run">月面跑酷</a><a href="#guestbook">留言板</a>
+      </nav>
+      <button class="film-button" type="button" id="replay-intro">
+        <span aria-hidden="true">▷</span> 列车开场
+      </button>
+      <details class="mobile-menu">
+        <summary>目录 <span aria-hidden="true">＋</span></summary>
+        <nav aria-label="章节目录">
+          <a href="#journey">毕业旅行</a><a href="#kiana-music">原声选集</a
+          ><a href="#moon-run">月面跑酷</a><a href="#guestbook">月面来信</a>
+        </nav>
+      </details>
+    </header>
+    <main id="main">
+      <section class="hero" id="welcome" aria-labelledby="hero-title">
+        <div class="hero-picture" aria-hidden="true">
+          <div class="sky-orbit"></div>
+          <div class="lunar-disc"></div>
+          <span class="sky-star">✧</span>
+        </div>
+        <div class="hero-art" id="hero-art">
+          <img
+            src="images/finality/kiana.webp"
+            srcset="
+              images/finality/kiana-640.webp  640w,
+              images/finality/kiana.webp     1198w
+            "
+            sizes="(max-width: 680px) 132vw, (max-width: 900px) 89vw, 70vw"
+            alt="终焉之律者琪亚娜，长发与羽翼随身展开"
+            width="1198"
+            height="1151"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-copy">
+          <p class="kicker hero-kicker">
+            <span class="line"></span> Honkai Impact 3rd
+            <span>/</span> Character memorial
+          </p>
+          <h1 id="hero-title" lang="en">
+            Kiana<br />
+            <em>Kaslana.</em>
+          </h1>
+          <p class="chinese-name">琪亚娜<span>·</span>卡斯兰娜</p>
+          <p class="heroline">为世界上所有的美好而战。</p>
+          <a href="#journey" class="ink-link"
+            >翻开回忆 <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="art-caption">
+          <i></i
+          ><span>终焉之律者<small lang="en">Herrscher of Finality</small></span>
+        </div>
+        <div class="hero-folio">
+          <span>月面漫游</span><i></i><span lang="en">Earth to Moon</span>
+        </div>
+      </section>
+      <section
+        class="memory chapter"
+        id="journey"
+        aria-labelledby="journey-title"
+      >
+        <header class="chapter-head">
+          <span class="kicker">01 <i></i> Memories</span>
+          <h2 id="journey-title">
+            毕业旅行<span lang="en">Graduation Trip</span>
+          </h2>
+        </header>
+        <div class="memory-spread">
+          <figure>
+            <a
+              class="pv"
+              href="https://www.bilibili.com/video/BV1Kj411g7Lu/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="在哔哩哔哩观看官方《毕业旅行》PV（新窗口）"
+              ><img
+                src="images/finality/graduation.webp"
+                width="960"
+                height="600"
+                alt="琪亚娜在列车上回望"
+                loading="lazy"
+              /><span class="watch"
+                ><b aria-hidden="true">▷</b> 观看官方短片 ↗</span
+              ></a
+            >
+            <figcaption>《崩坏3》官方动画短片 <span>毕业旅行</span></figcaption>
+          </figure>
+          <div class="memory-essay">
+            <p class="kicker">月面寄语</p>
+            <h3>然后，<br />向着明天。</h3>
+            <p>
+              这里是属于琪亚娜·卡斯兰娜的小小角落。把那些闪闪发光的瞬间，留在这片为她而亮的星空里。
+            </p>
+            <blockquote lang="en">
+              May you, the beauty of this world, <em>always shine.</em>
+            </blockquote>
           </div>
         </div>
-        <div class="game-stage" id="game-stage">
-          <canvas id="game-canvas" width="960" height="340" tabindex="0" aria-label="FlyMe2theMoon 琪亚娜 Q 版跑酷。空格、方向上键或 W 跳跃，P 或 Escape 暂停。也可以点击画面或下方跳跃按钮。">你的浏览器不支持 Canvas，请使用新版浏览器游玩。</canvas>
-          <div class="game-overlay" id="game-overlay">
-            <div class="overlay-content">
-              <span class="overlay-eyebrow" id="overlay-eyebrow">FLYME2THEMOON</span>
-              <h3 id="overlay-title">准备好出发了吗？</h3>
-              <p id="overlay-description">跃过月面结晶，收集沿途的星光。<br>这一次，陪她跑得再远一点。</p>
-              <button class="button game-start" id="start-button" type="button"><span aria-hidden="true">▷</span> 开始冒险</button>
-              <p class="overlay-hint" id="overlay-hint">空格 / ↑ 跳跃 · 手机轻触画面</p>
+      </section>
+      <section
+        class="sound chapter"
+        id="kiana-music"
+        aria-labelledby="music-heading"
+      >
+        <div class="sound-layout">
+          <div class="sound-title">
+            <span class="kicker">02 <i></i> Soundtrack</span>
+            <h2 id="music-heading">
+              原声选集<span lang="en">Soundtrack</span>
+            </h2>
+            <figure class="sleeve">
+              <img
+                src="images/finality/train-780.webp"
+                width="780"
+                height="439"
+                alt="驶向月面的列车车厢"
+                loading="lazy"
+              />
+              <figcaption>琪宝请你听听歌。</figcaption>
+            </figure>
+          </div>
+          <div class="audio-desk">
+            <div class="music-player">
+              <div class="music-track-info">
+                <div>
+                  <h3 id="music-title">「Da Capo」</h3>
+                  <p id="music-artist">HOYO-MiX</p>
+                </div>
+                <a
+                  id="music-open"
+                  href="https://music.163.com/song?id=2026565329"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >在网易云打开<span class="sr-only">，在新标签页打开</span></a
+                >
+              </div>
+              <div class="music-bottom-row">
+                <div
+                  class="music-controls"
+                  role="group"
+                  aria-label="音乐播放控制"
+                >
+                  <button
+                    id="music-previous"
+                    class="music-skip"
+                    type="button"
+                    aria-label="上一首"
+                  >
+                    <svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 4h2v12H4zm12 0v12L7 10z" />
+                    </svg>
+                  </button>
+                  <button
+                    id="music-play"
+                    class="music-play"
+                    type="button"
+                    aria-label="播放 Da Capo"
+                    aria-pressed="false"
+                  >
+                    <span id="music-play-icon" aria-hidden="true">▷</span>
+                  </button>
+                  <button
+                    id="music-next"
+                    class="music-skip"
+                    type="button"
+                    aria-label="下一首"
+                  >
+                    <svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path d="M14 4h2v12h-2zM4 4l9 6-9 6z" />
+                    </svg>
+                  </button>
+                </div>
+                <p id="music-message" role="status" aria-live="polite">
+                  未播放
+                </p>
+                <label
+                  class="music-volume"
+                  id="music-volume-group"
+                  for="music-volume"
+                >
+                  <span>音量</span>
+                  <input
+                    id="music-volume"
+                    type="range"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="70"
+                    aria-label="音乐音量"
+                    aria-valuetext="70%"
+                  />
+                  <output id="music-volume-value" for="music-volume"
+                    >70%</output
+                  >
+                </label>
+                <span class="music-time"
+                  ><span id="music-elapsed">0:00</span
+                  ><span aria-hidden="true"> / </span
+                  ><span id="music-duration">2:14</span></span
+                >
+              </div>
+              <input
+                id="music-progress"
+                class="music-progress"
+                type="range"
+                min="0"
+                max="134.594"
+                step="0.1"
+                value="0"
+                aria-label="歌曲播放进度"
+                aria-valuetext="0 分 0 秒，共 2 分 14 秒"
+                disabled
+              />
+              <audio id="music-audio" preload="none"></audio>
+            </div>
+            <div class="music-playlist" role="group" aria-label="选择歌曲">
+              <button type="button" data-track="0" aria-pressed="true">
+                <span>01</span> Da Capo
+              </button>
+              <button type="button" data-track="1" aria-pressed="false">
+                <span>02</span> 飞鸟说
+              </button>
+              <button type="button" data-track="2" aria-pressed="false">
+                <span>03</span> Moon Halo
+              </button>
+              <button type="button" data-track="3" aria-pressed="false">
+                <span>04</span> Starfall
+              </button>
+            </div>
+            <noscript
+              ><p class="music-noscript">
+                开启 JavaScript 后可在这里播放，也可以点击“在网易云打开”听歌。
+              </p></noscript
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        class="arcade chapter"
+        id="moon-run"
+        aria-labelledby="game-title"
+      >
+        <header class="chapter-head">
+          <span class="kicker">03 <i></i> Lunar Arcade</span>
+          <h2 id="game-title">月面跑酷<span lang="en">FlyMe2theMoon</span></h2>
+        </header>
+        <p class="arcade-copy">和究极无敌巨TM可爱的琪亚娜一起去月球吧</p>
+        <div class="game-panel" id="game-panel">
+          <div class="game-topbar">
+            <span class="game-label"
+              ><span aria-hidden="true">☾</span> FlyMe2theMoon</span
+            >
+            <div class="scoreboard" aria-label="游戏分数">
+              <span
+                ><small>本次得分</small><strong id="score">00000</strong></span
+              >
+              <span
+                ><small id="best-label">本机最高</small
+                ><strong id="best-score">00000</strong></span
+              >
             </div>
           </div>
-          <span class="game-live-status sr-only" id="game-status" role="status" aria-live="polite"></span>
-        </div>
-        <div class="game-controls">
-          <p><kbd>SPACE</kbd><span class="desktop-hint"> 或 <kbd>↑</kbd></span> 跳跃 <span class="control-dot">·</span> <span class="touch-hint">也可轻触画面</span></p>
-          <div class="control-buttons">
-            <button class="pause-button" id="pause-button" type="button" disabled aria-label="暂停游戏"><span aria-hidden="true">Ⅱ</span> 暂停</button>
-            <button class="jump-button" id="jump-button" type="button">跳跃 <span aria-hidden="true">↑</span></button>
+          <div class="game-stage" id="game-stage">
+            <canvas
+              id="game-canvas"
+              width="960"
+              height="340"
+              tabindex="0"
+              aria-label="FlyMe2theMoon 琪亚娜 Q 版跑酷。空格、方向上键或 W 跳跃，P 或 Escape 暂停。也可以点击画面或下方跳跃按钮。"
+              >你的浏览器不支持 Canvas，请使用新版浏览器游玩。</canvas
+            >
+            <div class="game-overlay" id="game-overlay">
+              <div class="overlay-content">
+                <span class="overlay-eyebrow" id="overlay-eyebrow"
+                  >FLYME2THEMOON</span
+                >
+                <h3 id="overlay-title">准备好出发了吗？</h3>
+                <p id="overlay-description">
+                  跃过月面结晶，收集沿途的星光。<br />这一次，陪她跑得再远一点。
+                </p>
+                <button
+                  class="button game-start"
+                  id="start-button"
+                  type="button"
+                >
+                  <span aria-hidden="true">▷</span> 开始冒险
+                </button>
+                <p class="overlay-hint" id="overlay-hint">
+                  空格 / ↑ 跳跃 · 手机轻触画面
+                </p>
+              </div>
+            </div>
+            <span
+              class="game-live-status sr-only"
+              id="game-status"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </div>
+          <div class="game-controls">
+            <p>
+              <kbd>SPACE</kbd
+              ><span class="desktop-hint"> 或 <kbd>↑</kbd></span> 跳跃
+              <span class="control-dot">·</span>
+              <span class="touch-hint">也可轻触画面</span>
+            </p>
+            <div class="control-buttons">
+              <button
+                class="pause-button"
+                id="pause-button"
+                type="button"
+                disabled
+                aria-label="暂停游戏"
+              >
+                <span aria-hidden="true">Ⅱ</span> 暂停
+              </button>
+              <button class="jump-button" id="jump-button" type="button">
+                跳跃 <span aria-hidden="true">↑</span>
+              </button>
+            </div>
           </div>
         </div>
+        <noscript
+          ><p class="noscript-message">
+            开启 JavaScript 后，就可以收下祝福和游玩
+            FlyMe2theMoon。页面和图片仍可正常浏览。
+          </p></noscript
+        >
+      </section>
+      <section
+        class="letters chapter"
+        id="guestbook"
+        aria-labelledby="letters-title"
+      >
+        <div class="letter-copy">
+          <span class="kicker">04 <i></i> Guestbook</span>
+          <h2 id="letters-title">
+            月面来信<span lang="en">Dear Captain,</span>
+          </h2>
+          <p class="poem">
+            火光与勇气编织成灿烂诗篇，<br />再捎上一份少女永恒的纯洁心愿，<br />飞往希冀之所在，飞往下一个光年。
+          </p>
+          <a
+            class="ink-link"
+            href="https://github.com/Ts1ngyun/kaslana1337/issues"
+            target="_blank"
+            rel="noopener noreferrer"
+            >去 GitHub 留言 <span aria-hidden="true">↗</span></a
+          >
+          <details id="guestbook-preview">
+            <summary>在这里读来信</summary>
+            <p id="guestbook-status" role="status"></p>
+            <ul id="guestbook-list"></ul>
+            <button id="retry-letters" type="button" hidden>再次读取</button
+            ><noscript>可点击上方 GitHub 链接查看全部来信。</noscript>
+          </details>
+        </div>
+        <aside class="postcard" aria-label="给舰长的祝福">
+          <div class="postcard-top">
+            <span>To my Captain</span
+            ><img
+              src="images/kiana.webp"
+              width="88"
+              height="88"
+              alt="欢呼的小琪亚娜"
+              loading="lazy"
+            />
+          </div>
+          <p id="time-greeting">舰长，今天也要开心哦～</p>
+          <button id="wish-button" type="button">
+            收下今日祝福 <span aria-hidden="true">✧</span>
+          </button>
+          <p class="signature">Kiana</p>
+        </aside>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <span class="footer-name">月面漫游</span>
+        <p>
+          非商业粉丝纪念站 · 角色与官方图像归 miHoYo / HoYoverse 所有。<br />本站问候与寄语为粉丝创作。
+        </p>
       </div>
-      <noscript><p class="noscript-message">开启 JavaScript 后，就可以收下祝福和游玩 FlyMe2theMoon。页面和图片仍可正常浏览。</p></noscript>
-</section>
-    <section class="letters chapter" id="guestbook" aria-labelledby="letters-title">
-      <div class="letter-copy"><span class="kicker">04 <i></i> Guestbook</span><h2 id="letters-title">月面来信<span lang="en">Dear Captain,</span></h2>
-        <p class="poem">火光与勇气编织成灿烂诗篇，<br>再捎上一份少女永恒的纯洁心愿，<br>飞往希冀之所在，飞往下一个光年。</p>
-        <a class="ink-link" href="https://github.com/Ts1ngyun/kaslana1337/issues" target="_blank" rel="noopener noreferrer">去 GitHub 留言 <span aria-hidden="true">↗</span></a>
-        <details id="guestbook-preview"><summary>在这里读来信</summary><p id="guestbook-status" role="status"></p><ul id="guestbook-list"></ul><button id="retry-letters" type="button" hidden>再次读取</button><noscript>可点击上方 GitHub 链接查看全部来信。</noscript></details>
-      </div>
-      <aside class="postcard" aria-label="给舰长的祝福"><div class="postcard-top"><span>To my Captain</span><img src="images/kiana.webp" width="88" height="88" alt="欢呼的小琪亚娜" loading="lazy"></div><p id="time-greeting">舰长，今天也要开心哦～</p><button id="wish-button" type="button">收下今日祝福 <span aria-hidden="true">✧</span></button><p class="signature">Kiana</p></aside>
-    </section>
-  </main>
-  <footer class="site-footer"><div><span class="footer-name">月面漫游</span><p>非商业粉丝纪念站 · 角色与官方图像归 miHoYo / HoYoverse 所有。<br>本站问候与寄语为粉丝创作。</p></div><nav aria-label="站点信息"><button id="motion-toggle" type="button" aria-pressed="true">动效 ON</button><a href="v2_final/index.html">V2 时光存档</a><a href="https://github.com/Ts1ngyun/kaslana1337">源码</a><a href="https://github.com/Ts1ngyun">Ts1ngyun ↗</a><a href="#top" aria-label="回到顶部，Rolling back the year">返回封面 ↑</a></nav></footer>
-    <div id="wish-toast" class="wish-toast" role="status" aria-live="polite" aria-atomic="true" hidden><span aria-hidden="true">✦</span><p id="wish-text"></p><button id="close-wish" type="button" aria-label="关闭祝福">×</button></div>
-  <noscript><div class="noscript-message">开启 JavaScript 后可体验开场动画、音乐和小游戏。图文内容可以继续浏览。</div></noscript>
-</body>
+      <nav aria-label="站点信息">
+        <button id="motion-toggle" type="button" aria-pressed="true">
+          动效 ON</button
+        ><a href="v2_final/index.html">V2 时光存档</a
+        ><a href="https://github.com/Ts1ngyun/kaslana1337">源码</a
+        ><a href="https://github.com/Ts1ngyun">Ts1ngyun ↗</a
+        ><a href="#top" aria-label="回到顶部，Rolling back the year"
+          >返回封面 ↑</a
+        >
+      </nav>
+    </footer>
+    <div
+      id="wish-toast"
+      class="wish-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    >
+      <span aria-hidden="true">✦</span>
+      <p id="wish-text"></p>
+      <button id="close-wish" type="button" aria-label="关闭祝福">×</button>
+    </div>
+    <noscript
+      ><div class="noscript-message">
+        开启 JavaScript 后可体验开场动画、音乐和小游戏。图文内容可以继续浏览。
+      </div></noscript
+    >
+  </body>
 </html>

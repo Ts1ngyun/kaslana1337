@@ -326,7 +326,19 @@
     description.textContent = '请刷新页面，再和琪亚娜一起出发。';
     status.textContent = '角色素材加载失败，请刷新页面。';
   });
-  characterAtlas.src = 'images/kiana-runner.png';
+  function loadCharacter() {
+    characterAtlas.src = 'images/kiana-runner.png';
+  }
+  if ('IntersectionObserver' in window) {
+    const preload = new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) return;
+      preload.disconnect();
+      loadCharacter();
+    }, { rootMargin: '700px' });
+    preload.observe(stage);
+  } else {
+    loadCharacter();
+  }
   resizeIfNeeded();
   scoreUpdate();
 })();
