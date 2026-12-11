@@ -769,7 +769,9 @@ input[type="range"] {
     font-size: 20px;
   }
   .heroline {
-    display: none;
+    display: block;
+    font-size: 13px;
+    margin: 7px 0 0;
   }
   .hero-art {
     inset: 24% -23% 0 -9%;
@@ -779,7 +781,7 @@ input[type="range"] {
     object-position: center top;
   }
   .hero .ink-link {
-    margin-top: 12px;
+    margin-top: 4px;
     min-height: 38px;
     font-size: 12px;
   }
@@ -900,21 +902,45 @@ html.motion-off {
   transform: none;
 }
 
-/* Align the moon to the portrait's face when tall viewports letterbox the art. */
+/* A portrait tablet pairs the face with the title, leaving the hands at the fold. */
 @media (min-width: 681px) and (max-width: 900px) and (orientation: portrait) {
+  .hero-copy {
+    top: 14%;
+  }
+  .hero-art {
+    inset: 3% -23% 0 34%;
+  }
+  .hero-art img {
+    position: absolute;
+    left: 50%;
+    width: auto;
+    max-width: none;
+    transform: translateX(-50%);
+  }
   .lunar-disc {
-    top: auto;
-    bottom: 32%;
-    width: 90%;
+    top: 8%;
     left: 6%;
+    width: 90%;
+  }
+  .hero-picture .sky-orbit {
+    top: 16%;
+  }
+}
+@media (min-width: 1800px) {
+  .hero-copy,
+  .hero-folio {
+    left: max(var(--gutter), calc((100vw - 2220px) / 2));
+  }
+  .hero h1 {
+    font-size: min(10.8vw, 290px);
   }
 }
 @media (max-width: 680px) {
   .hero-picture {
-    top: max(205px, 28%);
+    top: max(221px, 31%);
   }
   .hero-art {
-    top: max(190px, 24%);
+    top: max(203px, 26%);
   }
   .hero h1 em {
     margin-left: 0.19em;

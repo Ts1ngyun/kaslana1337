@@ -271,12 +271,8 @@
                 <p id="music-message" role="status" aria-live="polite">
                   未播放
                 </p>
-                <label
-                  class="music-volume"
-                  id="music-volume-group"
-                  for="music-volume"
-                >
-                  <span>音量</span>
+                <div class="music-volume" id="music-volume-group">
+                  <label for="music-volume">音量</label>
                   <input
                     id="music-volume"
                     type="range"
@@ -290,7 +286,7 @@
                   <output id="music-volume-value" for="music-volume"
                     >70%</output
                   >
-                </label>
+                </div>
                 <span class="music-time"
                   ><span id="music-elapsed">0:00</span
                   ><span aria-hidden="true"> / </span
@@ -348,7 +344,7 @@
             <span class="game-label"
               ><span aria-hidden="true">☾</span> FlyMe2theMoon</span
             >
-            <div class="scoreboard" aria-label="游戏分数">
+            <div class="scoreboard" role="group" aria-label="游戏分数">
               <span
                 ><small>本次得分</small><strong id="score">00000</strong></span
               >

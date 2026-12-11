@@ -496,7 +496,7 @@ html.intro-boot .site-footer {
   background: #e0caff;
   border-radius: 50%;
   box-shadow: 0 0 12px #d9b7ff;
-  animation: route-progress 6.4s linear forwards;
+  animation: route-progress 5s linear forwards;
 }
 .intro[data-phase="travel"] .intro-logo,
 .intro[data-phase="arrival"] .intro-logo {
@@ -621,4 +621,12 @@ html.intro-boot .site-footer {
     opacity: 1;
     translate: 0 0;
   }
+}
+
+/* The still carriage is also used on low-power devices with full-motion preferences. */
+.intro.film-still *,
+.intro.film-still *::before,
+.intro.film-still *::after {
+  animation: none !important;
+  transition: none !important;
 }

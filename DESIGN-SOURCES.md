@@ -1,4 +1,4 @@
-# V3 design sources
+# Design sources
 
 This iteration was developed locally and published with the owner's authorization. The existing GitHub Pages configuration is retained.
 
@@ -15,8 +15,12 @@ This iteration was developed locally and published with the owner's authorizatio
 
 ## Local preview
 
-Open `index.html` directly, or run `npm run dev` and visit the printed local URL. The opening runs on the first visit in a browser tab; use the header's replay button to see it again. Reduced motion skips the opening by default. The footer motion switch controls decorative effects.
+Open `index.html` directly, or run `npm run dev` and visit the printed local URL. The current edition starts at the cover. Use the header’s film button to play the opening. Reduced motion presents a still carriage. The footer motion switch controls decorative effects.
 
-New primary files: `css/finality.css`, `js/experience.js`. Existing `css/style.css` is retained as an original source but the new page uses `finality.css`.
+The memorial edition loads `css/memorial.css`, `css/film-game.css` and `js/experience.js`. Earlier stylesheet URLs are retained for compatibility.
+
+## Lunar memorial edition
+
+The original `lunar-study.webp` is a procedural illustration: layered noise, irregular rims and directional shading on a projected sphere. It is decorative art, not astronomical data. The 640-pixel character and 780-pixel train files are resized copies of the repository assets listed above. Reference-site screenshots in `docs/design-research/arknights/` document design observations only. The site renders none of these reference images.
 
 README.zh-CN.md and README.md provide Chinese and English documentation, including the GPT6.1Astra creative assistance credit.

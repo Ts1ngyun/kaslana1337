@@ -8,11 +8,12 @@ A non-commercial fan website dedicated to **Kiana Kaslana** from *Honkai Impact 
 
 ## Features
 
-- **Train opening**: the site's emblem appears, followed by a carriage and light transition into the page. Plays on the first visit in a browser tab; supports skipping, Escape, and replay.
+- **Train opening**: the site's emblem appears, followed by a carriage and light transition into the page. Play it from the masthead, skip it with Escape, or view its still scene with reduced motion.
 - **Finality artwork**: character art, stars, orbital details, subtle mouse parallax, and scroll reveals, with layouts for phones, tablets, and PCs.
 - **Graduation Trip memories**: retains the original Kiana image, quotations, and fan copy, with a link to the official PV.
-- **Music from Kiana**: a purple player for Da Capo, 飞鸟说, Moon Halo, and Starfall. Supports play/pause, track switching, seeking, and volume, preserving volume across tracks. NetEase audio is requested only after Play; no music files are stored in the repository. Each song links to its original page.
+- **Music from Kiana**: a midnight-blue player for Da Capo, 飞鸟说, Moon Halo, and Starfall. Supports play/pause, track switching, seeking, and volume, preserving volume across tracks. NetEase audio is requested only after Play; no music files are stored in the repository. Each song links to its original page.
 - **FlyMe2theMoon**: a local chibi Kiana runner. Jump over moon crystals and collect stars for 25 points each. Each run randomly chooses one of three expressions, preserved through pause/resume.
+- **Guestbook**: open the original GitHub Issues board or expand recent letters on demand.
 - **Local records**: the personal best stays in the current browser, with no accounts or online leaderboard. Keyboard and touch controls are supported. The game pauses when switching tabs, leaving the game area, or resizing the screen.
 - **Greetings and wishes**: welcomes the captain according to the visitor's local clock and includes a daily encouragement button. This copy is fan-written, not official character dialogue.
 - **Motion and accessibility**: respects reduced-motion preferences, provides a footer motion switch, keyboard focus indicators and status announcements, and a **Rolling back the year** link to return to the top.
@@ -54,7 +55,9 @@ Built with HTML5, CSS3, vanilla JavaScript, and Canvas 2D, without runtime depen
 
 ```text
 index.html                  Current page
-css/finality.css            Finality theme, opening, and responsive styles
+css/memorial.css            Editorial cover, typography and responsive components
+css/film-game.css           Train film, runner and blessing notification
+js/guestbook.js             Read-only preview of GitHub Issues
 js/experience.js            Opening, parallax, reveals, and motion switch
 js/site.js                  Local-time greetings and wishes
 js/music.js                 Online music player
@@ -85,3 +88,5 @@ The train environment and chibi runner atlas were created using the built-in ima
 ## Author
 
 Created and maintained by [Ts1ngyun](https://github.com/Ts1ngyun), **with creative assistance from GPT6.1Astra**.
+
+[Design and maintenance notes](docs/design-research/system.md) · [QA evidence](docs/qa/README.md)

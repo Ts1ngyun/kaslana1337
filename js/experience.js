@@ -36,6 +36,7 @@
   }
   replay.addEventListener("click", () => {
     const animate = motionEnabled() && !lowPower;
+    intro.classList.toggle("film-still", !animate);
     intro.dataset.phase = animate ? "logo" : "travel";
     intro.setAttribute("aria-hidden", "false");
     root.classList.add("intro-boot");
