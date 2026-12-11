@@ -1,6 +1,6 @@
 # Design sources
 
-This iteration was developed locally and published with the owner's authorization. The existing GitHub Pages configuration is retained.
+The preceding Finality edition introduced the following artwork. The lunar memorial edition reuses these repository assets and retains the existing GitHub Pages configuration.
 
 - Opening reference: [Honkai Impact 3rd — Graduation Trip, official PV](https://www.bilibili.com/video/BV1Kj411g7Lu/). The opening uses a custom fan-site emblem and a new train environment, not the production studios' logos.
 - `images/finality/graduation.webp`: official PV cover, retrieved from the public Bilibili video metadata. Source: https://i1.hdslb.com/bfs/archive/05133458ba400998f8b87532c46f781059c5c8d7.jpg
