@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Existing high score carries over through the production storage key",
+    "result": "pass"
+  },
+  {
+    "name": "Reduced motion: film is closed at entry",
+    "result": "pass"
+  },
+  {
+    "name": "Visitor greeting, wish and keyboard dismissal",
+    "result": "pass"
+  },
+  {
+    "name": "Four local track choices; no audio requested on selection",
+    "result": "pass"
+  },
+  {
+    "name": "Real HTML audio play, seek, pause and volume with silent WAV fixture",
+    "result": "pass"
+  },
+  {
+    "name": "Audio provider failure leaves external track link and readable message",
+    "result": "pass"
+  },
+  {
+    "name": "Canvas runner starts; keyboard jump and pause/resume preserve expression",
+    "result": "pass"
+  },
+  {
+    "name": "Archive pages and original guestbook target",
+    "result": "pass"
+  },
+  {
+    "name": "Opt-in Issues preview, empty list, retry, graceful error and loaded message",
+    "result": "pass"
+  },
+  {
+    "name": "No uncaught page errors",
+    "result": "pass"
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "reduce": [
+    {
+      "phase": "travel",
+      "visible": "motion-off intro-boot",
+      "animations": [],
+      "route": 0
+    }
+  ],
+  "low": [
+    {
+      "phase": "travel",
+      "visible": "intro-boot",
+      "animations": [
+        {
+          "name": "arrive",
+          "ms": 600
+        }
+      ],
+      "route": 0
+    }
+  ],
+  "normal": [
+    {
+      "phase": "logo",
+      "visible": "intro-boot",
+      "animations": [
+        {
+          "name": "logo-draw",
+          "ms": 1700
+        },
+        {
+          "name": "logo-appear",
+          "ms": 1400
+        },
+        {
+          "name": "logo-appear",
+          "ms": 1500
+        },
+        {
+          "name": "route-progress",
+          "ms": 5000
+        },
+        {
+          "name": "arrive",
+          "ms": 600
+        }
+      ],
+      "route": 0.16363636363636364
+    },
+    {
+      "phase": "arrival",
+      "visible": "intro-boot",
+      "animations": [
+        {
+          "name": "height",
+          "ms": 1000
+        },
+        {
+          "name": "height",
+          "ms": 1000
+        },
+        {
+          "name": "transform",
+          "ms": 5000
+        },
+        {
+          "name": "filter",
+          "ms": 2200
+        },
+        {
+          "name": "transform",
+          "ms": 5000
+        },
+        {
+          "name": "opacity",
+          "ms": 1000
+        },
+        {
+          "name": "transform",
+          "ms": 1000
+        },
+        {
+          "name": "opacity",
+          "ms": 1300
+        },
+        {
+          "name": "transform",
+          "ms": 1400
+        },
+        {
+          "name": "logo-draw",
+          "ms": 1700
+        },
+        {
+          "name": "logo-appear",
+          "ms": 1400
+        },
+        {
+          "name": "logo-appear",
+          "ms": 1500
+        },
+        {
+          "name": "door-open",
+          "ms": 1400
+        },
+        {
+          "name": "door-open",
+          "ms": 1400
+        },
+        {
+          "name": "route-progress",
+          "ms": 5000
+        },
+        {
+          "name": "arrive",
+          "ms": 600
+        }
+      ],
+      "route": 1
+    },
+    {
+      "phase": "arrival",
+      "visible": "",
+      "animations": [
+        {
+          "name": "arrive",
+          "ms": 600
+        }
+      ],
+      "route": 0
+    }
+  ]
+}

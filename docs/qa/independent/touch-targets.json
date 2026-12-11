@@ -1,0 +1,20 @@
+{
+  "#music-open": {
+    "x": 290,
+    "y": 2015.96875,
+    "width": 78,
+    "height": 40
+  },
+  "#music-volume": {
+    "x": 270.640625,
+    "y": 2090.5625,
+    "width": 63,
+    "height": 36
+  },
+  "#music-progress": {
+    "x": 22,
+    "y": 2162.5625,
+    "width": 346,
+    "height": 36
+  }
+}
