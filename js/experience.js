@@ -10,12 +10,16 @@
   const replay = document.getElementById('replay-intro');
   const motionButton = document.getElementById('motion-toggle');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let motion = !reduced.matches;
-  try { if (localStorage.getItem('kiana-motion') === 'off') motion = false; } catch (_) {}
+  const lowPower = navigator.connection?.saveData ||
+    (navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 4);
+  let preference = 'on';
+  try { preference = localStorage.getItem('kiana-motion') || 'on'; } catch (_) {}
+  let motion = !reduced.matches && preference === 'on';
   let introActive = false;
   let introTimers = [];
-  let returnFocus = null;
+  let returnFocus = main;
   let leavingTimer = 0;
+  const background = [main, header, footer, document.querySelector('.skip-link'), document.getElementById('wish-toast')];
 
   function clearIntroTimers() {
     introTimers.forEach(clearTimeout);
@@ -24,104 +28,86 @@
     clearTimeout(leavingTimer);
   }
   function setBlocked(blocked) {
-    [main, header, footer].forEach(element => { element.inert = blocked; });
+    background.forEach(element => { element.inert = blocked; });
   }
   function finishIntro(animate = false) {
-    if (!introActive && !root.classList.contains('intro-boot')) return;
+    if (!introActive) return;
     clearIntroTimers();
     introActive = false;
-    if (animate && motion) intro.classList.add('is-leaving');
+    const showArrival = animate && motion && !lowPower;
+    intro.classList.toggle('is-leaving', showArrival);
     root.classList.remove('intro-boot');
     setBlocked(false);
+    returnFocus.focus({ preventScroll: true });
+    intro.inert = true;
     intro.setAttribute('aria-hidden', 'true');
-    if (motion) {
-      body.classList.remove('just-arrived');
-      void body.offsetWidth;
-      body.classList.add('just-arrived');
-    }
+    body.classList.toggle('just-arrived', showArrival);
     try { sessionStorage.setItem('kiana-v3-arrived', '1'); } catch (_) {}
-    if (returnFocus) returnFocus.focus({ preventScroll: true });
-    else if (document.activeElement === skip) {
-      main.setAttribute('tabindex', '-1');
-      main.focus({ preventScroll: true });
-    }
     leavingTimer = setTimeout(() => {
       intro.classList.remove('is-leaving');
       body.classList.remove('just-arrived');
     }, 1800);
+    updateStarLoop();
   }
   function startIntro(manual = false) {
     clearIntroTimers();
-    if (!motion) {
-      root.classList.remove('intro-boot');
-      intro.setAttribute('aria-hidden', 'true');
-      setBlocked(false);
-      return;
-    }
-    // Starting the opening always returns to the same arrival point.
     if (manual) window.scrollTo({ top: 0, behavior: 'instant' });
-    returnFocus = manual ? replay : null;
+    returnFocus = manual ? replay : main;
     introActive = true;
+    const still = !motion || lowPower;
+    intro.classList.toggle('film-still', still);
     intro.classList.remove('is-leaving');
-    intro.dataset.phase = 'logo';
+    body.classList.remove('just-arrived');
+    intro.dataset.phase = still ? 'travel' : 'logo';
+    intro.inert = false;
     intro.setAttribute('aria-hidden', 'false');
-    root.classList.remove('intro-boot');
-    void intro.offsetWidth;
     root.classList.add('intro-boot');
-    setBlocked(true);
     skip.focus({ preventScroll: true });
-    introTimers.push(setTimeout(() => { intro.dataset.phase = 'travel'; }, 2050));
-    introTimers.push(setTimeout(() => { intro.dataset.phase = 'arrival'; }, 5000));
-    introTimers.push(setTimeout(() => finishIntro(true), 6400));
-    // Always release the page even if an animation or image fails.
-    window.kianaIntroSafety = setTimeout(() => finishIntro(false), 9000);
+    setBlocked(true);
+    updateStarLoop();
+    if (!still) {
+      introTimers.push(setTimeout(() => { intro.dataset.phase = 'travel'; }, 2050));
+      introTimers.push(setTimeout(() => { intro.dataset.phase = 'arrival'; }, 5000));
+    }
+    introTimers.push(setTimeout(() => finishIntro(!still), still ? 3200 : 6400));
   }
-  skip.addEventListener('click', () => finishIntro(false));
-  replay.addEventListener('click', () => {
-    if (!motion) setMotion(true);
-    startIntro(true);
-  });
+  skip.addEventListener('click', () => finishIntro());
+  replay.addEventListener('click', () => startIntro(true));
   intro.addEventListener('keydown', event => {
-    if (event.key === 'Escape') { event.preventDefault(); finishIntro(false); }
+    if (event.key === 'Escape') { event.preventDefault(); finishIntro(); }
     if (event.key === 'Tab') { event.preventDefault(); skip.focus(); }
   });
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && introActive) finishIntro(false);
+    if (document.hidden) finishIntro();
   });
 
-  function syncMotionLabel() {
+  function syncMotion() {
+    motion = !reduced.matches && preference === 'on';
     body.classList.toggle('motion-off', !motion);
-    motionButton.textContent = motion ? '动效 ON' : '动效 OFF';
+    root.classList.toggle('instant-scroll', !motion);
+    motionButton.textContent = reduced.matches ? '已跟随系统减弱动态' : motion ? '动效 ON' : '动效 OFF';
     motionButton.setAttribute('aria-pressed', String(motion));
-  }
-  function setMotion(enabled) {
-    motion = enabled;
-    syncMotionLabel();
-    if (!motion) finishIntro(false);
-    try { localStorage.setItem('kiana-motion', motion ? 'on' : 'off'); } catch (_) {}
+    motionButton.disabled = reduced.matches;
+    if (!motion && introActive) finishIntro();
     updateStarLoop();
   }
-  motionButton.addEventListener('click', () => setMotion(!motion));
-  reduced.addEventListener('change', event => setMotion(!event.matches));
-  syncMotionLabel();
-  if (root.classList.contains('intro-boot') && motion) startIntro();
-  else {
-    clearTimeout(window.kianaIntroSafety);
-    root.classList.remove('intro-boot');
-    intro.setAttribute('aria-hidden', 'true');
-  }
+  motionButton.addEventListener('click', () => {
+    preference = preference === 'off' ? 'on' : 'off';
+    try { localStorage.setItem('kiana-motion', preference); } catch (_) {}
+    syncMotion();
+  });
+  reduced.addEventListener('change', syncMotion);
 
   const reveals = [...document.querySelectorAll('.reveal')];
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !lowPower) {
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
+          if (motion) entry.target.classList.add('is-visible');
           observer.unobserve(entry.target);
         }
       });
     }, { threshold: .08, rootMargin: '0px 0px 20px 0px' });
-    root.classList.add('reveal-enabled');
     reveals.forEach(element => observer.observe(element));
   }
 
@@ -136,7 +122,7 @@
   const art = document.getElementById('hero-art');
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
   hero.addEventListener('pointermove', event => {
-    if (!motion || !finePointer.matches) return;
+    if (!motion || lowPower || !finePointer.matches) return;
     const rect = hero.getBoundingClientRect();
     art.style.setProperty('--parallax-x', ((event.clientX / rect.width - .5) * 13).toFixed(1) + 'px');
     art.style.setProperty('--parallax-y', (((event.clientY - rect.top) / rect.height - .5) * 9).toFixed(1) + 'px');
@@ -180,8 +166,9 @@
     if (!ctx) return;
     cancelAnimationFrame(raf);
     raf = 0;
+    if (document.hidden || !visible || introActive) return;
     drawStars();
-    if (motion && visible && !document.hidden) raf = requestAnimationFrame(starFrame);
+    if (motion && !lowPower) raf = requestAnimationFrame(starFrame);
   }
   function resizeStars() {
     if (!ctx) return;
@@ -197,8 +184,21 @@
     new IntersectionObserver(entries => { visible = entries[0].isIntersecting; updateStarLoop(); }, { threshold: 0 }).observe(hero);
   }
   document.addEventListener('visibilitychange', updateStarLoop);
-  window.addEventListener('pagehide', () => { cancelAnimationFrame(raf); if (introActive) finishIntro(false); clearIntroTimers(); });
+  window.addEventListener('pagehide', () => {
+    if (introActive) finishIntro();
+    clearIntroTimers();
+    cancelAnimationFrame(raf);
+    intro.classList.remove('is-leaving');
+    body.classList.remove('just-arrived');
+  });
   window.addEventListener('pageshow', () => { if (!introActive) setBlocked(false); updateStarLoop(); });
   resizeStars();
-  updateStarLoop();
+  syncMotion();
+  if (root.classList.contains('intro-boot') && motion) startIntro();
+  else {
+    clearTimeout(window.kianaIntroSafety);
+    root.classList.remove('intro-boot');
+    intro.inert = true;
+    intro.setAttribute('aria-hidden', 'true');
+  }
 })();

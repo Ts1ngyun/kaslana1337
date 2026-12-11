@@ -1,0 +1,635 @@
+{
+  "mobile-operator": {
+    "url": "https://ak.hypergryph.com/#operator",
+    "canvas": 4,
+    "svg": 92,
+    "styles": 11,
+    "videos": [
+      [
+        750,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 66,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      844,
+      844
+    ]
+  },
+  "mobile-index": {
+    "url": "https://ak.hypergryph.com/#index",
+    "canvas": 4,
+    "svg": 92,
+    "styles": 11,
+    "videos": [
+      [
+        750,
+        4,
+        false
+      ]
+    ],
+    "imageLoad": 66,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      844,
+      844
+    ]
+  },
+  "desktop-index": {
+    "url": "https://ak.hypergryph.com/#index",
+    "canvas": 4,
+    "svg": 98,
+    "styles": 11,
+    "videos": [
+      [
+        1920,
+        4,
+        false
+      ]
+    ],
+    "imageLoad": 69,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      900,
+      900
+    ]
+  },
+  "desktop-operator": {
+    "url": "https://ak.hypergryph.com/#operator",
+    "canvas": 4,
+    "svg": 98,
+    "styles": 11,
+    "videos": [
+      [
+        1920,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 69,
+    "animations": [
+      "CSSTransition",
+      "CSSTransition",
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      900,
+      900
+    ]
+  },
+  "desktop-world": {
+    "url": "https://ak.hypergryph.com/#world",
+    "canvas": 4,
+    "svg": 98,
+    "styles": 11,
+    "videos": [
+      [
+        1920,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 69,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      900,
+      900
+    ]
+  },
+  "mobile-world": {
+    "url": "https://ak.hypergryph.com/#world",
+    "canvas": 4,
+    "svg": 92,
+    "styles": 11,
+    "videos": [
+      [
+        750,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 66,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      844,
+      844
+    ]
+  },
+  "desktop-interaction": {
+    "initial": {
+      "url": "https://ak.hypergryph.com/#world",
+      "scrollY": 0,
+      "scrollH": 900,
+      "hash": "#world"
+    },
+    "beforeHover": [
+      [
+        "rgb(255, 255, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0.3s"
+      ],
+      [
+        "rgb(255, 255, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(255, 255, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ]
+    ],
+    "afterHover": [
+      [
+        "rgb(25, 209, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0.3s"
+      ],
+      [
+        "rgb(25, 209, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ],
+      [
+        "rgb(25, 209, 255)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "none",
+        "0s"
+      ]
+    ],
+    "afterWheel": {
+      "url": "https://ak.hypergryph.com/#media",
+      "scrollY": 0,
+      "scrollH": 900,
+      "hash": "#media"
+    },
+    "computedTypeSamples": [
+      [
+        "Novecentosanswide-Bold",
+        "54px",
+        "400",
+        "rgba(24, 209, 255, 0.25)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "30px",
+        "400",
+        "rgb(171, 171, 171)"
+      ],
+      [
+        "Novecentosanswide-Bold",
+        "15px",
+        "400",
+        "rgb(171, 171, 171)"
+      ],
+      [
+        "Oswald-Medium",
+        "84px",
+        "400",
+        "rgb(36, 36, 36)"
+      ],
+      [
+        "Oswald-Medium",
+        "15px",
+        "400",
+        "rgb(25, 209, 255)"
+      ],
+      [
+        "Oswald-Medium",
+        "18px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Bold",
+        "37.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "45px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Regular",
+        "10.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "10.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "15px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Bender-Bold",
+        "10.5px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "40.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "12px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "9px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "sans-serif",
+        "10.5px",
+        "700",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "sans-serif",
+        "10.5px",
+        "700",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "sans-serif",
+        "45px",
+        "700",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Bender-Bold",
+        "7.5px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "12px",
+        "400",
+        "rgb(255, 255, 255)"
+      ]
+    ]
+  },
+  "mobile-information": {
+    "url": "https://ak.hypergryph.com/#information",
+    "canvas": 4,
+    "svg": 92,
+    "styles": 11,
+    "videos": [
+      [
+        750,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 66,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      844,
+      844
+    ]
+  },
+  "mobile-interaction": {
+    "initial": {
+      "url": "https://ak.hypergryph.com/#world",
+      "scrollY": 0,
+      "scrollH": 844,
+      "hash": "#world"
+    },
+    "navLinks": [
+      "",
+      "INDEX\n首页",
+      "INFORMATION\n情报",
+      "OPERATOR\n干员",
+      "WORLD\n设定",
+      "MEDIA\n泰拉万象",
+      "MORE\n更多内容"
+    ],
+    "computedTypeSamples": [
+      [
+        "SourceHanSans-Medium",
+        "9.36px",
+        "400",
+        "rgb(176, 176, 176)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "31.2px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Bold",
+        "16.64px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Regular",
+        "8.32px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Oswald-Medium",
+        "58.24px",
+        "400",
+        "rgb(36, 36, 36)"
+      ],
+      [
+        "Oswald-Medium",
+        "10.4px",
+        "400",
+        "rgb(25, 209, 255)"
+      ],
+      [
+        "Oswald-Medium",
+        "12.48px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Bold",
+        "26px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Regular",
+        "7.28px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "7.28px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "10.4px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "Bender-Bold",
+        "7.28px",
+        "400",
+        "rgb(0, 0, 0)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "28.08px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "8.32px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Medium",
+        "6.24px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "sans-serif",
+        "9.36px",
+        "700",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Novecentosanswide-Bold",
+        "20.8px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "sans-serif",
+        "24.96px",
+        "700",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "Bender-Bold",
+        "7.28px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "SourceHanSans-Bold",
+        "10.4px",
+        "400",
+        "rgb(255, 255, 255)"
+      ],
+      [
+        "sans-serif",
+        "9.36px",
+        "700",
+        "rgb(0, 0, 0)"
+      ]
+    ]
+  },
+  "desktop-information": {
+    "url": "https://ak.hypergryph.com/#information",
+    "canvas": 4,
+    "svg": 98,
+    "styles": 11,
+    "videos": [
+      [
+        1920,
+        4,
+        true
+      ]
+    ],
+    "imageLoad": 69,
+    "animations": [
+      "_affc9204",
+      "_c27e7a22",
+      "_e0716b08",
+      "_1381d70c",
+      "_3ba08937"
+    ],
+    "fonts": [
+      "Bender-Regular",
+      "Bender-Bold",
+      "Oswald-Medium",
+      "Oswald-DemiBold",
+      "Novecentosanswide-Medium",
+      "Novecentosanswide-DemiBold",
+      "Novecentosanswide-Bold",
+      "Novecentosanswide-UltraBold",
+      "SourceHanSans-Regular",
+      "SourceHanSans-Bold"
+    ],
+    "scroll": [
+      0,
+      900,
+      900
+    ]
+  }
+}

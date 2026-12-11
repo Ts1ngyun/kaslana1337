@@ -1,0 +1,50 @@
+{
+  "endpoint": "POST /v2/scrape",
+  "request": {
+    "url": "https://ak.hypergryph.com/#index",
+    "formats": [
+      "html",
+      "screenshot"
+    ],
+    "waitFor": 3000
+  },
+  "htmlCharacters": 166956,
+  "tags": {
+    "html": 1,
+    "body": 1,
+    "div": 841,
+    "video": 1,
+    "canvas": 4,
+    "svg": 92,
+    "use": 65,
+    "button": 1,
+    "img": 69,
+    "a": 55,
+    "span": 31,
+    "defs": 26,
+    "g": 16,
+    "path": 44,
+    "table": 1,
+    "tbody": 1,
+    "tr": 2,
+    "td": 6,
+    "br": 2,
+    "p": 1,
+    "next-route-announcer": 1
+  },
+  "hashReferences": [
+    "https://ak.hypergryph.com/#index",
+    "https://ak.hypergryph.com/#information",
+    "https://ak.hypergryph.com/#media",
+    "https://ak.hypergryph.com/#more",
+    "https://ak.hypergryph.com/#operator",
+    "https://ak.hypergryph.com/#world"
+  ],
+  "metadata": {
+    "title": "明日方舟 - Arknights",
+    "sourceURL": "https://ak.hypergryph.com/#index",
+    "statusCode": 200,
+    "url": "https://ak.hypergryph.com/#index"
+  },
+  "receivedScreenshot": true
+}

@@ -1,6 +1,6 @@
-# V3 design sources
+# Finality design sources
 
-This iteration was developed locally and published with the owner's authorization. The existing GitHub Pages configuration is retained.
+The website uses the original Finality artwork, layout and train opening.
 
 - Opening reference: [Honkai Impact 3rd — Graduation Trip, official PV](https://www.bilibili.com/video/BV1Kj411g7Lu/). The opening uses a custom fan-site emblem and a new train environment, not the production studios' logos.
 - `images/finality/graduation.webp`: official PV cover, retrieved from the public Bilibili video metadata. Source: https://i1.hdslb.com/bfs/archive/05133458ba400998f8b87532c46f781059c5c8d7.jpg
@@ -17,6 +17,6 @@ This iteration was developed locally and published with the owner's authorizatio
 
 Open `index.html` directly, or run `npm run dev` and visit the printed local URL. The opening runs on the first visit in a browser tab; use the header's replay button to see it again. Reduced motion skips the opening by default. The footer motion switch controls decorative effects.
 
-New primary files: `css/finality.css`, `js/experience.js`. Existing `css/style.css` is retained as an original source but the new page uses `finality.css`.
+The 640-pixel character and 780-pixel train images are resized copies of the corresponding assets above. `css/finality.css` and `js/experience.js` control their presentation. The reference screenshots in [design research](docs/design-research/arknights/README.md) document observations from the Arknights website. The runtime uses the Kiana artwork listed here.
 
 README.zh-CN.md and README.md provide Chinese and English documentation, including the GPT6.1Astra creative assistance credit.

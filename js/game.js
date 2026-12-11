@@ -84,7 +84,6 @@
     overlay.hidden = state === 'running';
     pauseButton.disabled = state !== 'running' && state !== 'paused';
     pauseButton.innerHTML = state === 'paused' ? '<span aria-hidden="true">▷</span> 继续' : '<span aria-hidden="true">Ⅱ</span> 暂停';
-    pauseButton.setAttribute('aria-label', state === 'paused' ? '继续游戏' : '暂停游戏');
     jumpButton.disabled = state === 'paused' || state === 'over';
     if (state === 'paused') {
       eyebrow.textContent = 'TAKE A LITTLE BREAK';
@@ -326,7 +325,19 @@
     description.textContent = '请刷新页面，再和琪亚娜一起出发。';
     status.textContent = '角色素材加载失败，请刷新页面。';
   });
-  characterAtlas.src = 'images/kiana-runner.png';
+  function loadCharacter() {
+    characterAtlas.src = 'images/kiana-runner.png';
+  }
+  if ('IntersectionObserver' in window) {
+    const preload = new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) return;
+      preload.disconnect();
+      loadCharacter();
+    }, { rootMargin: '700px' });
+    preload.observe(stage);
+  } else {
+    loadCharacter();
+  }
   resizeIfNeeded();
   scoreUpdate();
 })();
