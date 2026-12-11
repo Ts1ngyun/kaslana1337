@@ -967,3 +967,17 @@ html.motion-off {
     transform: rotate(45deg);
   }
 }
+
+/* The native slider keeps its thin track inside a larger touch target. */
+@media (pointer: coarse) {
+  .music-volume input,
+  .music-progress {
+    min-height: 36px;
+    touch-action: pan-y;
+  }
+  .music-track-info a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+}
