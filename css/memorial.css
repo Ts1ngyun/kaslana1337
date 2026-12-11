@@ -201,3 +201,14 @@ input[type=range] { accent-color: var(--pink); }
 html.motion-off { scroll-behavior: auto; }
 .motion-off *,.motion-off *::before,.motion-off *::after { animation: none !important; transition: none !important; }
 .motion-off .hero-art,.motion-off .pv:hover img { transform: none; }
+
+/* Align the moon to the portrait's face when tall viewports letterbox the art. */
+@media (min-width:681px) and (max-width:900px) and (orientation:portrait) {
+  .lunar-disc { top: auto; bottom: 32%; width: 90%; left: 6%; }
+}
+@media (max-width:680px) {
+  .hero-picture { top: max(205px,28%); }
+  .hero-art { top: max(190px,24%); }
+  .hero h1 em { margin-left: .19em; }
+  .hero-folio { display: none; }
+}
